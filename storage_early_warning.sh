@@ -2,7 +2,7 @@
 # storage_early_warning.sh
 # Read-only storage early-warning checks for Linux (Debian-focused).
 #
-# Copyright (c) 2026, Mnheia <mnheia@gmail.com>
+# Copyright (c) 2026 Mnheia
 #
 # This module is free software; you can redistribute it and/or modify it
 # under the terms of GNU general public license (gpl) version 3.

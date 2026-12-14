@@ -1,4 +1,4 @@
-Copyright (c) 2026, Mnheia <mnheia@gmail.com>
+Copyright (c) 2026 Mnheia
 
 # storage_early_warning
 A read-only Linux storage health and early-warning script.
